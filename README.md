@@ -39,14 +39,14 @@ Your computer hosts the vault. The listed plan includes **10 GB of relay transfe
 
 Do not post connection QRs, connection codes, plugin data files, keys or vault contents in public issues. A connection code grants access to begin pairing and is private.
 
-## Current alpha limits
+## Sync limits
 
 - Individual synced files can be up to **64 MiB** only after every approved device has announced large-file support; otherwise the compatibility limit remains **8 MiB**. Update the relay and all paired plugins, and let each device sync before sending larger files. This release does not support unlimited file sizes or whole-vault streaming.
 - Nonoverlapping Markdown edits can merge automatically within a **128 KiB** text limit when a shared version is available. Overlapping or otherwise unmergeable edits preserve both versions for review. You can choose a version or provide merged text; there is no promise that every simultaneous edit will merge automatically.
 - Existing binary replacements and remote deletions require an explicit review decision. Choices apply to the versions shown; if either version changes, review again. Interrupted writes or unexpected edits remain held for recovery, while other eligible files can continue syncing.
 - Recovery copies stay outside the synchronized file list. The plugin's recovery view restores a separate file into **Helenite Recovered** for inspection. These local copies do not replace an independent backup and cannot recover a lost encryption key or notes missing from every device.
 - Mobile sync runs while Obsidian is active. Continuous background synchronization on iOS or Android is not guaranteed.
-- Helenite 0.1.14 requires **Obsidian 1.7.4** or later. Version 0.1.5 was tested on desktop Obsidian 1.7.4 for settings persistence and two-way sync with a local test client. The four-word pairing flow has also been exercised on iPhone and Android.
+- Helenite 0.1.15 requires **Obsidian 1.7.4** or later. Version 0.1.5 was tested on desktop Obsidian 1.7.4 for settings persistence and two-way sync with a local test client. The four-word pairing flow has also been exercised on iPhone and Android.
 - Start with a disposable test vault and retain your own backups. Automated test results do not replace Windows, macOS, Linux, Android and iPhone acceptance.
 
 ## Source and license

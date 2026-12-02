@@ -1,9 +1,9 @@
 {
   "id": "helenite",
   "name": "Helenite",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "minAppVersion": "1.7.4",
-  "description": "Independent encrypted vault sync and device pairing. Early test release requiring your own host computer or server.",
+  "description": "Sync your notes and attachments across devices with end-to-end encryption. Use your own computer or server as the host.",
   "author": "Egress",
   "isDesktopOnly": false
 }
