@@ -1,16 +1,27 @@
 # Helenite
 
-By **Egress**. Independently developed encrypted vault sync for Obsidian.
-Helenite is not an official Obsidian product and is not affiliated with Obsidian.
+![Helenite — Encrypted local-host sync for Obsidian](https://helenite.net/helenite-share.png)
 
-The plugin is free to install from the [Obsidian community directory](https://community.obsidian.md/plugins/helenite). Check sync availability in your [Helenite account](https://helenite.net/account?lang=en). [Setup guide](https://helenite.net/guide?lang=en)
-This repository contains built plugin release assets. Source development takes place in a separate private repository.
-Obsidian supports a [separate private source repository](https://docs.obsidian.md/community-directory/manage-entry) for build verification through its Community directory GitHub App.
+By **Egress**. End-to-end encrypted Obsidian sync that keeps your vault on **your own computer** instead of uploading it to a third-party cloud.
+
+> Helenite is independently developed by Egress. It is **not** an official Obsidian product and is not affiliated with, sponsored by, or endorsed by Obsidian.
+
+## At a glance
+
+- **Your computer hosts the vault:** Notes and attachments stay on your Mac or Linux computer and approved devices — never stored permanently in a third-party cloud.
+- **Honest trade-off:** Your host computer needs to be running for changes to sync. You can still edit locally on your phone while the host is offline; changes sync once it reconnects.
+- **Built for Mac/Linux + iPhone/Android:** Avoids iCloud Drive offload delays and duplicate-file conflicts. Pair a phone by scanning a QR code and confirming four English words in order.
+- **No vault-count or storage-size tiers:** Storage is bounded by your own devices. Includes **10 GB/month** of encrypted blind-relay traffic (direct local transfers are unlimited).
+- **7-day card-free trial:** Try sync with your email before adding a payment card. After the trial, plans are **USD 4/month or USD 30/year** (plus applicable tax).
+
+[Website & downloads](https://helenite.net) · [Start 7-day card-free trial](https://helenite.net/account?lang=en) · [Compare sync options](https://helenite.net/compare) · [Setup guide](https://helenite.net/guide?lang=en)
+
+---
 
 ## Install and connect
 
-1. In the Helenite desktop app, select your computer’s Obsidian vault and install the plugin there. Enable Helenite in Obsidian and keep the host app and vault open.
-2. On your phone, create and open an empty local Obsidian vault with the same name shown on the computer.
+1. Install the **Helenite** desktop app on your computer ([Apple silicon Mac or Ubuntu x64](https://helenite.net/#downloads)), select your Obsidian vault, and install the plugin there. Enable Helenite in Obsidian and keep the host app and vault open.
+2. On your phone, create and open an empty local Obsidian vault with the same name shown on the computer (with iCloud off on iOS).
 3. In that vault, open **Settings → Community plugins → Browse**, search for **Helenite**, select **Install**, then **Enable**. The directory lists Jinho Jeong. The installed plugin credits Egress.
 4. Scan the computer's connection QR and choose the target vault if prompted. Approve the phone on the computer when all four English words match in order. If one device shows a long code, expand **Full fingerprint for older versions** on the other device and compare the complete codes.
 
@@ -18,13 +29,13 @@ The QR connects a plugin that is already installed; it does not install a plugin
 
 Setup, troubleshooting and recovery: [English guide](docs/USER-GUIDE.md) · [한국어 가이드](docs/USER-GUIDE.ko.md).
 
-Obsidian manages plugin updates through the directory. The three files for a specific release are also available in [GitHub releases](https://github.com/Jinhojeong/helenite-plugin/releases).
+Obsidian manages plugin updates through the [Obsidian community directory](https://community.obsidian.md/plugins/helenite). The three files for a specific release are also available in [GitHub releases](https://github.com/Jinhojeong/helenite-plugin/releases).
 
 ## Payment and accounts
 
 **Community payment category: Paid.** Downloading and installing the plugin is free; Helenite synchronization requires an active subscription or an explicitly offered trial. Existing local notes remain readable, copyable and exportable after the subscription ends. Development-only local testing is not a permanent free synchronization plan.
 
-The listed prices are **USD 3 per month or USD 24 per year**. Sign in by email on your [Helenite account page](https://helenite.net/account?lang=en) to see your access status and available options.
+Every new account can start a **7-day card-free trial** (starts when your first computer registers). After the trial, plans are **USD 4 per month or USD 30 per year**, plus applicable taxes shown before payment. Sign in by email on your [Helenite account page](https://helenite.net/account?lang=en) to see your access status and available options.
 
 Your computer hosts the vault. The listed plan includes **10 GB of relay transfers per account per UTC calendar month**. An available direct connection can continue after that allowance is used. The relay allowance resets on the first of the month at 00:00 UTC. Read the [service terms](https://helenite.net/terms?lang=en).
 
@@ -46,10 +57,12 @@ Do not post connection QRs, connection codes, plugin data files, keys or vault c
 - Existing binary replacements and remote deletions require an explicit review decision. Choices apply to the versions shown; if either version changes, review again. Interrupted writes or unexpected edits remain held for recovery, while other eligible files can continue syncing.
 - Recovery copies stay outside the synchronized file list. The plugin's recovery view restores a separate file into **Helenite Recovered** for inspection. These local copies do not replace an independent backup and cannot recover a lost encryption key or notes missing from every device.
 - Mobile sync runs while Obsidian is active. Continuous background synchronization on iOS or Android is not guaranteed.
-- Helenite 0.1.15 requires **Obsidian 1.7.4** or later. Version 0.1.5 was tested on desktop Obsidian 1.7.4 for settings persistence and two-way sync with a local test client. The four-word pairing flow has also been exercised on iPhone and Android.
+- Helenite 0.1.16 requires **Obsidian 1.7.4** or later. Version 0.1.5 was tested on desktop Obsidian 1.7.4 for settings persistence and two-way sync with a local test client. The four-word pairing flow has also been exercised on iPhone and Android.
 - Start with a disposable test vault and retain your own backups. Automated test results do not replace Windows, macOS, Linux, Android and iPhone acceptance.
 
 ## Source and license
+
+This repository contains built plugin release assets. Source development takes place in a separate private repository. Obsidian supports a [separate private source repository](https://docs.obsidian.md/community-directory/manage-entry) for build verification through its Community directory GitHub App.
 
 Helenite was independently implemented and does not include or depend on the Obsidian LiveSync repository. Bundled code remains readable; there is no source map or private monorepo archive in the release.
 
