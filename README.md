@@ -22,7 +22,7 @@ By **Egress**. End-to-end encrypted Obsidian sync that keeps your vault on **you
 
 1. Install the **Helenite** desktop app on your computer ([Apple silicon Mac or Ubuntu x64](https://helenite.net/#downloads)), select your Obsidian vault, and install the plugin there. Enable Helenite in Obsidian and keep the host app and vault open.
 2. On your phone, create and open an empty local Obsidian vault with the same name shown on the computer (with iCloud off on iOS).
-3. In that vault, open **Settings → Community plugins → Browse**, search for **Helenite**, select **Install**, then **Enable**. The directory lists Jinho Jeong. The installed plugin credits Egress.
+3. In that vault, open **Settings → Community plugins → Browse**, search for **Helenite**, select **Install**, then **Enable**.
 4. Scan the computer's connection QR and choose the target vault if prompted. Approve the phone on the computer when all four English words match in order. If one device shows a long code, expand **Full fingerprint for older versions** on the other device and compare the complete codes.
 
 The QR connects a plugin that is already installed; it does not install a plugin or create an Obsidian vault. Use an empty local vault for the first test. An Android phone does not need access to the host's iCloud folder.
